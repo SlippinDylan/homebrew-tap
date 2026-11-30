@@ -7,6 +7,43 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Cellar</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Mon, 30 Nov 2026 07:34:34 +0000</pubDate>
+            <link>https://github.com/SlippinDylan/Cellar</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Added
+
+- Added selectable Homebrew cache cleanup categories (`Outdated & Stale Archives` and `Current & Recent Package Downloads`) with live item counts, size estimates, and scope preview.
+
+### Improved
+
+- Aligned Cask uninstall footer warnings inline with the action buttons and hid them once uninstallation completes.
+- Added `Cancel` and `Retry` actions alongside the official Homebrew website link when Homebrew setup fails.
+
+### Fixed
+
+- Verified global package uninstalls under npm 11 when `dependencies` is omitted from `npm ls -g --json`, while still detecting broken global `bin` symlink residues.
+- Coordinated pre- and post-installation refreshes around Homebrew Node installation and guarded `AppModel.refresh()` synchronously against concurrent re-entrancy.
+
+## 安装
+
+1. 打开 DMG，将 `Cellar.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Cellar.app
+   ```
+
+> 此版本使用 Apple Development 签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/SlippinDylan/Cellar/releases/download/v0.1.0-beta.5/Cellar-0.1.0-beta.5.dmg" length="9650136" type="application/octet-stream" sparkle:edSignature="4iVdk7jIdcZZd3hLT6nu3YNGdyIWOIcvo4wfMwL4gpwUtAMpgoKlQzXae4nGwei08848L2+owPL+/kjlFcmwAQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 30 Nov 2026 03:31:55 +0000</pubDate>
             <link>https://github.com/SlippinDylan/Cellar</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -79,46 +116,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/SlippinDylan/Cellar/releases/download/v0.1.0-beta.3/Cellar-0.1.0-beta.3.dmg" length="9085536" type="application/octet-stream" sparkle:edSignature="FqgpE7tykSivyfkR3t+CHzFYnLumiwYJuFlF4xKPRUnxBANSnkhq+NSj1CdNW0uh6k3sFtoXmbWPUFFvWJwFBw=="/>
         </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 27 Nov 2026 11:36:26 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Cellar</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-beta.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Improved
-
-- Compacted confirmation, completion, and progress sheets across Terminal, Tap, npm, Node, Home setup, and Maintenance views so short content hugs tightly without excess blank boxes.
-- Simplified the Oh My Zsh and Zsh tidy confirmation sheets by folding target paths directly into the description when no file list is needed.
-- Redesigned all Batch Install stages (checking indicator in footer, compact two-column review grid, live per-item spinners during execution, and unified result tiles).
-- Removed the duplicate spinner inside the Formula and npm uninstall modal.
-
-### Fixed
-
-- Retried transient GitHub API errors, shared ETag caching when verifying the official Homebrew installer, and reported API rate limits explicitly.
-- Fixed installing uninstalled global npm packages (such as `@antfu/ni`) on npm 11 when `npm ls -g <pkg> --depth=0 --json` omits the `dependencies` object.
-- Preserved Discover search query, scope, and results across sidebar switches, fixed Homebrew cards remaining stuck on Uninstall after removal, and tinted uninstall card spinners red.
-- Prevented the Batch Install package editor from clipping the last line horizontally after deleting rows.
-
-## 安装
-
-1. 打开 DMG，将 `Cellar.app` 拖到 `Applications`。
-2. 移除下载隔离属性：
-
-   ```bash
-   sudo xattr -rd com.apple.quarantine /Applications/Cellar.app
-   ```
-
-> 此版本使用 Apple Development 签名，未经 Apple 公证。
-
-]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Cellar/releases/download/v0.1.0-beta.2/Cellar-0.1.0-beta.2.dmg" length="9033106" type="application/octet-stream" sparkle:edSignature="p3bVEe2TiuczS0FzHOMjGfaVdVOAtVIMNmRia//DQyZNS1IYG2xd1c16DlscpOlMKk8N1AFJe4iM52MQhn/dAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: KAJeihSkb3NSQpxY9zgk3WAeaf98m2rPehEuctsmD9LKH+kD1aVkejsoGKRJKcBNz08YYKs13gNOgxxRMfawCg==
-length: 7442
+edSignature: d9fVEXD7vUvIkzRQH1HAusttX6lOp2iWauOZxfeyYHS2cPOm5SV5nEdyBKjnJ443UgFAvlszFqKXfY7q98zBBg==
+length: 7025
 -->
