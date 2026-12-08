@@ -6,6 +6,44 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Techne</title>
         <item>
+            <title>0.9.0</title>
+            <pubDate>Tue, 08 Dec 2026 17:39:04 +0000</pubDate>
+            <link>https://github.com/SlippinDylan/Techne</link>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### 新增
+
+- 新增主从分栏工作区布局与 IDE 风格 Git Diff 查看器（支持并排对比与统一视图、文件级与工作区级安全放弃更改及废纸篓隔离）。
+- 新增原生 `⌘,` 设置窗口与独立文件日志（`~/Library/Logs/Techne/techne.log`，支持日志等级过滤、打开/导出/清空）。
+
+### 调整
+
+- 将项目上下文控制项（分支切换、多启动模式、远程地址、命令配置、运行时端口与 PID）整合至项目详情顶部工具栏，并按项目类型隐藏小程序不适用的端口或 PID 信息。
+- 统一全应用空状态与提示页的液态玻璃图标风格和垂直间距；重构 Android 应用部署页居中状态视图与深色可折叠终端抽屉。
+- 将受管理浏览器实例数据迁移至 `~/Library/Application Support/studio.slippindylan.Techne/browsers/`，并统一采用 macOS 26 Liquid Glass 控件样式。
+
+### 修复
+
+- 加固持久化、备份恢复、Git 切换分支/大小写重命名恢复、进程清理与 ADB 多设备部署状态同步。
+- 修复分栏裁剪、终端抽屉展开/收起与全屏按钮位置错位、以及暗色按钮点击热区等问题。
+
+## 安装
+
+1. 打开 DMG，将 `Techne.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Techne.app
+   ```
+
+> 此版本使用 Apple Development 签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/SlippinDylan/Techne/releases/download/v0.9.0/Techne-0.9.0.dmg" length="10892451" type="application/octet-stream" sparkle:edSignature="VrqyEoGlH5RUB+NGM9OHuit3Rdv5zQj5+lKEvBlWcjzTv2S6LW3Atoih58Q2PRWacL1b018FdttZJYDJMfqpAA=="/>
+        </item>
+        <item>
             <title>0.8.1</title>
             <pubDate>Sun, 20 Sep 2026 07:06:08 +0000</pubDate>
             <link>https://github.com/SlippinDylan/Techne</link>
@@ -64,37 +102,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/SlippinDylan/Techne/releases/download/v0.8.0/Techne-0.8.0.dmg" length="10066827" type="application/octet-stream" sparkle:edSignature="mvtA54Y/C7eXhjtGowIHNnx06xQnlfyS6s6/Cr6DW+/0qX5K6e1MZ73P54HLjdzCiD7NL0UDIl1nfLv9bR6lAg=="/>
         </item>
         <item>
-            <title>0.7.0</title>
-            <pubDate>Sun, 20 Sep 2026 03:27:32 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Techne</link>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### 调整
-
-- 将项目页面顶部的四项统计信息整合为带短分隔线的单一卡片。
-- 设置页顶部增加“通用、关于”Pane，并将关于页面从侧边栏移入设置。
-- 将项目卡片操作按钮整合为带短分隔线的紧凑胶囊工具栏。
-- 重新组织项目卡片的路径、分支、运行状态、Git 警告与终端输出层级。
-- 在工具栏、项目操作区和设置操作中采用 macOS Liquid Glass，并统一滚动区域表现。
-- 精简日志与 Android 部署页面，将日志操作迁移到系统工具栏并按需显示终端输出。
-
-## 安装
-
-1. 打开 DMG，将 `Techne.app` 拖到 `Applications`。
-2. 移除下载隔离属性：
-
-   ```bash
-   sudo xattr -rd com.apple.quarantine /Applications/Techne.app
-   ```
-
-> 此版本使用 Apple Development 签名，未经 Apple 公证。
-
-]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Techne/releases/download/v0.7.0/Techne-0.7.0.dmg" length="10035094" type="application/octet-stream" sparkle:edSignature="ZG36p/MCnxZwlQxZTRvOp50zS0xQm10pKWeLM7MN9he3CsO6dmQL5M6Ib79xFASp5fdHMOxiAItDozjizh82Cw=="/>
-        </item>
-        <item>
             <title>0.3.0</title>
             <pubDate>Thu, 17 Sep 2026 14:02:18 +0000</pubDate>
             <link>https://github.com/SlippinDylan/Techne</link>
@@ -132,6 +139,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: NEwUr33FqyHJ1jEdH9LxWrabmx/UeHpEPWS+KPd6/3kwU3tg1yLDVMqGWVKEcSLp4jU44i0jKxuCn61k+qmrDQ==
-length: 6589
+edSignature: blU7Xhs3aXE0gH8KFK0AvTJpeem3/hdEAkIFj3mttcTl6csb+FHwtvwYnHbQCGwt0pIOan9XhFiHmu0RpGxBBQ==
+length: 7170
 -->

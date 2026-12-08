@@ -1,6 +1,6 @@
 cask "techne" do
-  version "0.8.1"
-  sha256 "00f100f796a4f90a0a9e487557afe50a4a6b746d7d37ea18280b2acd444694aa"
+  version "0.9.0"
+  sha256 "29f06a123abc1a9ee5ef19d3a8efa44badb29ecafd9c0837599d475f377eeadd"
 
   url "https://github.com/SlippinDylan/Techne/releases/download/v#{version}/Techne-#{version}.dmg"
   name "Techne"
