@@ -26,9 +26,8 @@ brew install --cask alcove@beta
 | Cellar | `cellar` / `cellar@alpha` / `cellar@beta` | Published by the first matching Sparkle-enabled release |
 | Kairos | `kairos@beta` | Published by the next Sparkle-enabled beta release |
 | Palmos | `palmos@beta` | Published by the next Sparkle-enabled beta release |
-| Techne | `techne@beta` | Published by the next Sparkle-enabled beta release |
 
-The Cellar, Kairos, Palmos, and Techne commands become available only after their Cask
+The Cellar, Kairos, and Palmos commands become available only after their Cask
 files appear in this repository. Each application publishes its own Cask and
 signed feed after a successful GitHub Release.
 
